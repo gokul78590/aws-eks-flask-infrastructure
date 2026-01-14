@@ -1,4 +1,4 @@
-# AWS EKS Flask Application Deployment
+# Testing AWS EKS Flask Application Deployment
 
 This project demonstrates how to set up a containerized Python Flask application on AWS using Terraform, EKS, and S3. Below are the steps performed, with actual images and explanations for each stage of the process.
 
